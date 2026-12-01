@@ -1,23 +1,77 @@
 {
- "date": "2026-11-30",
- "count": 1,
+ "date": "2026-12-01",
+ "count": 4,
  "jobs": [
   {
-   "id": "6a0287655403cf08",
-   "title": "2027 Graduate Development Programme Reopens - Opportunity for Additional Graduates",
-   "company": "Public Investment Corporation (PIC)",
-   "sector": "Banking & Finance",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
+   "id": "8704f31d3dcd99ba",
+   "title": "Junior Risk Coordinator",
+   "company": "Hatch",
+   "sector": "Engineering & Built Environment",
+   "location": "Johannesburg, Gauteng, ZA",
+   "province": "Gauteng",
+   "job_type": "Entry-level",
    "faculties": [
-    "IT"
+    "Commerce"
    ],
    "closing_date": null,
+   "posted_date": "2026-11-30",
+   "url": "https://jobs.hatch.com/job/Johannesburg-Junior-Risk-Coordinator-Gaut/1454292400/",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "confidence": "high"
+  },
+  {
+   "id": "fd8eab70075cd544",
+   "title": "Operational Paramedic",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health"
+   ],
+   "closing_date": "2026-12-04",
    "posted_date": null,
-   "url": "https://www.pic.gov.za/documents/publications/360/d6ce2809b14340ff8a33d6a88910e115.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-11-30T04%3A40%3A17Z&ske=2026-11-30T07%3A10%3A17Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-11-30T04%3A35%3A17Z&se=2026-11-30T07%3A10%3A17Z&sr=b&sp=r&sig=r7MsXEsncZzHzeKA7zJBsTxxr4jE%2FIO5Va7SHKA04f8%3D",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "url": "https://careers.mediclinic.com/ER24/job/ER24-Limpopo-Operational-Paramedic-Limp-Voortrekke/1461639733/",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "confidence": "check"
+  },
+  {
+   "id": "820b3dbc3eb3de05",
+   "title": "Clinical Nurse (R/N) - PB Qualified (6 Months)",
+   "company": "Netcare",
+   "sector": "Health & Pharma",
+   "location": "Netcare Pretoria East Hospital, South Africa",
+   "province": "Gauteng",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health"
+   ],
+   "closing_date": null,
+   "posted_date": "2025-09-05",
+   "url": "https://netcare.wd103.myworkdayjobs.com/Netcareexternal/job/Netcare-Pretoria-East-Hospital/Clinical-Nurse--R-N----PB-Qualified--6-Months-_JR101622",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "confidence": "check"
+  },
+  {
+   "id": "8c2332801c41c78a",
+   "title": "HR Intern",
+   "company": "Valterra Platinum (formerly Anglo American Platinum)",
+   "sector": "Mining & Resources",
+   "location": "Rustenburg, za",
+   "province": "North West",
+   "job_type": "Internship",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-11-30",
+   "url": "https://jobs.smartrecruiters.com/ValterraPlatinum1/744000164309454",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
    "confidence": "high"
   }
  ]
