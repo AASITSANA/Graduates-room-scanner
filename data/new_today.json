@@ -1,28 +1,46 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "count": 4,
  "jobs": [
   {
-   "id": "8704f31d3dcd99ba",
-   "title": "Junior Risk Coordinator",
-   "company": "Hatch",
-   "sector": "Engineering & Built Environment",
-   "location": "Johannesburg, Gauteng, ZA",
+   "id": "8657233c78cc20db",
+   "title": "Graduate development programme",
+   "company": "African Rainbow Minerals (ARM)",
+   "sector": "Mining & Resources",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "All faculties"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://www.arm.co.za/pdf/careers/limpopo/two-rivers/graduate-advert.pdf",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "confidence": "high"
+  },
+  {
+   "id": "3b19461dde4825a6",
+   "title": "Agent: Capitec Sales",
+   "company": "Capitec Bank",
+   "sector": "Banking & Finance",
+   "location": "Johannesburg, ZA",
    "province": "Gauteng",
    "job_type": "Entry-level",
    "faculties": [
     "Commerce"
    ],
    "closing_date": null,
-   "posted_date": "2026-11-30",
-   "url": "https://jobs.hatch.com/job/Johannesburg-Junior-Risk-Coordinator-Gaut/1454292400/",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "confidence": "high"
+   "posted_date": "2026-11-21",
+   "url": "https://careers.capitecbank.co.za/job/Johannesburg-Agent-Capitec-Sales/1459482933/",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "confidence": "check"
   },
   {
-   "id": "fd8eab70075cd544",
-   "title": "Operational Paramedic",
+   "id": "d184f97257cccb6a",
+   "title": "Scanner Operator",
    "company": "Mediclinic Southern Africa",
    "sector": "Health & Pharma",
    "location": "",
@@ -33,45 +51,27 @@
    ],
    "closing_date": "2026-12-04",
    "posted_date": null,
-   "url": "https://careers.mediclinic.com/ER24/job/ER24-Limpopo-Operational-Paramedic-Limp-Voortrekke/1461639733/",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Hermanus-Scanner-Operator-Herm-Ravenscrof/1461999933/",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "confidence": "check"
   },
   {
-   "id": "820b3dbc3eb3de05",
-   "title": "Clinical Nurse (R/N) - PB Qualified (6 Months)",
-   "company": "Netcare",
-   "sector": "Health & Pharma",
-   "location": "Netcare Pretoria East Hospital, South Africa",
-   "province": "Gauteng",
-   "job_type": "Entry-level",
+   "id": "53de15fd06aaba8d",
+   "title": "Graduate Recruitment",
+   "company": "National Treasury",
+   "sector": "Government",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
    "faculties": [
-    "Health"
+    "All faculties"
    ],
    "closing_date": null,
-   "posted_date": "2025-09-05",
-   "url": "https://netcare.wd103.myworkdayjobs.com/Netcareexternal/job/Netcare-Pretoria-East-Hospital/Clinical-Nurse--R-N----PB-Qualified--6-Months-_JR101622",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "confidence": "check"
-  },
-  {
-   "id": "8c2332801c41c78a",
-   "title": "HR Intern",
-   "company": "Valterra Platinum (formerly Anglo American Platinum)",
-   "sector": "Mining & Resources",
-   "location": "Rustenburg, za",
-   "province": "North West",
-   "job_type": "Internship",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-11-30",
-   "url": "https://jobs.smartrecruiters.com/ValterraPlatinum1/744000164309454",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "posted_date": null,
+   "url": "https://archive.treasury.gov.za/graduate/default.aspx",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "confidence": "high"
   }
  ]
