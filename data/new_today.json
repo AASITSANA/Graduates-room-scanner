@@ -1,78 +1,43 @@
 {
- "date": "2026-12-02",
- "count": 4,
+ "date": "2026-12-03",
+ "count": 2,
  "jobs": [
   {
-   "id": "8657233c78cc20db",
-   "title": "Graduate development programme",
-   "company": "African Rainbow Minerals (ARM)",
-   "sector": "Mining & Resources",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "All faculties"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.arm.co.za/pdf/careers/limpopo/two-rivers/graduate-advert.pdf",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "confidence": "high"
-  },
-  {
-   "id": "3b19461dde4825a6",
-   "title": "Agent: Capitec Sales",
-   "company": "Capitec Bank",
-   "sector": "Banking & Finance",
-   "location": "Johannesburg, ZA",
-   "province": "Gauteng",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-11-21",
-   "url": "https://careers.capitecbank.co.za/job/Johannesburg-Agent-Capitec-Sales/1459482933/",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "confidence": "check"
-  },
-  {
-   "id": "d184f97257cccb6a",
-   "title": "Scanner Operator",
+   "id": "af052dc7ad9cad2d",
+   "title": "Phlebotomist - Emergency Unit",
    "company": "Mediclinic Southern Africa",
    "sector": "Health & Pharma",
    "location": "",
    "province": "",
    "job_type": "Entry-level",
    "faculties": [
-    "Health"
+    "Health",
+    "IT"
    ],
-   "closing_date": "2026-12-04",
+   "closing_date": "2026-12-17",
    "posted_date": null,
-   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Hermanus-Scanner-Operator-Herm-Ravenscrof/1461999933/",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Cape-Gate-Phlebotomist-Emergency-Unit-Brac-Tanner-Str/1462539733/",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "confidence": "check"
   },
   {
-   "id": "53de15fd06aaba8d",
-   "title": "Graduate Recruitment",
-   "company": "National Treasury",
-   "sector": "Government",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
+   "id": "d0b80404f7b3f5f3",
+   "title": "Marketing Coordinator Mr Price",
+   "company": "Mr Price Group",
+   "sector": "Retail",
+   "location": "Durban, Kwazulu Natal, South Africa",
+   "province": "KwaZulu-Natal",
+   "job_type": "Entry-level",
    "faculties": [
-    "All faculties"
+    "Commerce"
    ],
    "closing_date": null,
-   "posted_date": null,
-   "url": "https://archive.treasury.gov.za/graduate/default.aspx",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "confidence": "high"
+   "posted_date": "2026-12-02",
+   "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4953",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "confidence": "check"
   }
  ]
 }
