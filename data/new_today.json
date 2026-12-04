@@ -1,10 +1,10 @@
 {
- "date": "2026-12-03",
- "count": 2,
+ "date": "2026-12-04",
+ "count": 3,
  "jobs": [
   {
-   "id": "af052dc7ad9cad2d",
-   "title": "Phlebotomist - Emergency Unit",
+   "id": "9267d4b29892717a",
+   "title": "Industrial Site Based - Advanced Life Support (ALS Paramedic)",
    "company": "Mediclinic Southern Africa",
    "sector": "Health & Pharma",
    "location": "",
@@ -12,32 +12,51 @@
    "job_type": "Entry-level",
    "faculties": [
     "Health",
-    "IT"
+    "Engineering"
    ],
-   "closing_date": "2026-12-17",
+   "closing_date": "2026-12-04",
    "posted_date": null,
-   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Cape-Gate-Phlebotomist-Emergency-Unit-Brac-Tanner-Str/1462539733/",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "url": "https://careers.mediclinic.com/ER24/job/Middelburg-Industrial-Site-Based-Advanced-Life-Support-%28ALS-Paramedic%29-Midd-Witkoppen/1406366733/",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
    "confidence": "check"
   },
   {
-   "id": "d0b80404f7b3f5f3",
-   "title": "Marketing Coordinator Mr Price",
-   "company": "Mr Price Group",
-   "sector": "Retail",
-   "location": "Durban, Kwazulu Natal, South Africa",
-   "province": "KwaZulu-Natal",
-   "job_type": "Entry-level",
+   "id": "becc4d4bac524178",
+   "title": "Commerce Graduates",
+   "company": "Takealot Group",
+   "sector": "Technology",
+   "location": "Cape Town",
+   "province": "Western Cape",
+   "job_type": "Graduate programme",
    "faculties": [
     "Commerce"
    ],
    "closing_date": null,
-   "posted_date": "2026-12-02",
-   "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4953",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "confidence": "check"
+   "posted_date": "2026-12-03",
+   "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8440643",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "confidence": "high"
+  },
+  {
+   "id": "9ddc982a5efacfc7",
+   "title": "DynamX Trainee Programme",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "HQ Sandton, South Africa",
+   "province": "Gauteng",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce",
+    "IT"
+   ],
+   "closing_date": "2026-12-16",
+   "posted_date": "2026-12-03",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/HQ-Sandton/DynamX-Trainee-Programme_30106522",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "confidence": "high"
   }
  ]
 }
