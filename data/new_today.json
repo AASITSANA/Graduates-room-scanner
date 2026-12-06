@@ -1,42 +1,5 @@
 {
- "date": "2026-12-05",
- "count": 2,
- "jobs": [
-  {
-   "id": "644156c4bf98113a",
-   "title": "Nurse Educator",
-   "company": "Mediclinic Southern Africa",
-   "sector": "Health & Pharma",
-   "location": "",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Health"
-   ],
-   "closing_date": "2026-12-10",
-   "posted_date": null,
-   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Training-Nurse-Educator-Polo-Du-Toit-St/1364600633/",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "confidence": "check"
-  },
-  {
-   "id": "2d2436bd9b63c3f5",
-   "title": "eLearning Content Developer & Administrator Support Internship",
-   "company": "OUTsurance",
-   "sector": "Insurance & Investment",
-   "location": "Centurion, GP, za",
-   "province": "Gauteng",
-   "job_type": "Internship",
-   "faculties": [
-    "IT"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-04",
-   "url": "https://jobs.smartrecruiters.com/OUTsurance/744000165250624",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "confidence": "high"
-  }
- ]
+ "date": "2026-12-06",
+ "count": 0,
+ "jobs": []
 }
