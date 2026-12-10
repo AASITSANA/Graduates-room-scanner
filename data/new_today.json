@@ -1,83 +1,46 @@
 {
- "date": "2026-12-09",
- "count": 7,
+ "date": "2026-12-10",
+ "count": 4,
  "jobs": [
   {
-   "id": "8180e78c9c70edae",
-   "title": "Electrician TVET Intern",
-   "company": "Discovery",
-   "sector": "Insurance & Investment",
-   "location": "Sandton - 1 Discovery Place, GP, ZA, 2196",
-   "province": "Gauteng",
-   "job_type": "Internship",
-   "faculties": [
-    "Engineering"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-07",
-   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Electrician-TVET-Intern-GP-2196/1463707233/",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "confidence": "high"
-  },
-  {
-   "id": "bc75fd786d2e53be",
-   "title": "Internship: HR Administrator",
-   "company": "Discovery",
-   "sector": "Insurance & Investment",
-   "location": "Sandton - 1 Discovery Place, GP, ZA, 2196",
-   "province": "Gauteng",
-   "job_type": "Internship",
-   "faculties": [
-    "Humanities",
-    "Commerce",
-    "Health"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-07",
-   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Internship-HR-Administrator-GP-2196/1463848133/",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "confidence": "high"
-  },
-  {
-   "id": "a18df7de010213ac",
-   "title": "SeedZ Management Trainee Programme",
-   "company": "L'Oréal South Africa",
+   "id": "bb209c99aaf50b1f",
+   "title": "Graduate In Training, Software development, Vanderbijlpark (S4-GI)",
+   "company": "ArcelorMittal South Africa",
    "sector": "Manufacturing & FMCG",
    "location": "",
    "province": "",
-   "job_type": "Trainee",
+   "job_type": "Graduate programme",
    "faculties": [
+    "IT",
     "Commerce"
    ],
-   "closing_date": null,
+   "closing_date": "2026-12-22",
    "posted_date": null,
-   "url": "https://careers.loreal.com/en/loreal-seedz-management-trainee-programme",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "url": "https://arcelormittalsa.ci.hr/applicant/index.php?controller=Listings&method=view&listingid=eca94156-f578-418f-81b6-a5a86979022f",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "confidence": "high"
   },
   {
-   "id": "191f3107b674e068",
-   "title": "Pharmacist - 91 hours",
-   "company": "Mediclinic Southern Africa",
-   "sector": "Health & Pharma",
+   "id": "c4f7854570283a23",
+   "title": "Junior Accountant - Sobert",
+   "company": "Clicks Group",
+   "sector": "Retail",
    "location": "",
    "province": "",
    "job_type": "Entry-level",
    "faculties": [
-    "Health"
+    "Commerce"
    ],
-   "closing_date": "2026-12-10",
+   "closing_date": "2026-12-15",
    "posted_date": null,
-   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Kloof-Pharmacist-91-hours-Eras-Jochemus-S/1463803233/",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "confidence": "check"
+   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=c8cbb2c4-6322-4dc9-954f-bb5dc3940f99",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "confidence": "high"
   },
   {
-   "id": "e5580283d3eaf7b9",
+   "id": "7d15533d23f003d6",
    "title": "Junior Fund Accountant",
    "company": "Public Investment Corporation (PIC)",
    "sector": "Banking & Finance",
@@ -89,48 +52,28 @@
    ],
    "closing_date": null,
    "posted_date": null,
-   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-09T04%3A53%3A52Z&ske=2026-12-09T07%3A23%3A52Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-09T04%3A48%3A52Z&se=2026-12-09T07%3A23%3A52Z&sr=b&sp=r&sig=xooVOWByCufZXKQgQoRyaGAYhXSOl8eJAHQjcaRDor8%3D",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-10T05%3A05%3A56Z&ske=2026-12-10T07%3A35%3A56Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-10T05%3A00%3A56Z&se=2026-12-10T07%3A35%3A56Z&sr=b&sp=r&sig=9%2Bgq8jkLXeJqj1ZXfzelNL1cmFxoQqyb28dRQLEC%2BEw%3D",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "confidence": "high"
   },
   {
-   "id": "fea30de1a8a88213",
-   "title": "Internships",
-   "company": "Sibanye-Stillwater",
-   "sector": "Mining & Resources",
-   "location": "",
-   "province": "",
-   "job_type": "Internship",
+   "id": "becc4d4bac524178",
+   "title": "Commerce Graduates",
+   "company": "Takealot Group",
+   "sector": "Technology",
+   "location": "Cape Town",
+   "province": "Western Cape",
+   "job_type": "Graduate programme",
    "faculties": [
-    "Health",
-    "Commerce",
-    "Engineering"
+    "Commerce"
    ],
    "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.sibanyestillwater.com/careers/south-africa/",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "posted_date": "2026-12-03",
+   "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8440643",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "confidence": "high"
-  },
-  {
-   "id": "63da6fba1df564de",
-   "title": "BREWING PROCESS OPERATOR",
-   "company": "The South African Breweries (AB InBev)",
-   "sector": "Manufacturing & FMCG",
-   "location": "Ibhayi Brewery, South Africa",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Engineering"
-   ],
-   "closing_date": "2026-12-16",
-   "posted_date": "2026-12-08",
-   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Ibhayi-Brewery/BREWING-PROCESS-OPERATOR_30106814-1",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "confidence": "check"
   }
  ]
 }
