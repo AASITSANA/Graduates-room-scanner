@@ -1,46 +1,45 @@
 {
- "date": "2026-12-10",
- "count": 4,
+ "date": "2026-12-11",
+ "count": 3,
  "jobs": [
   {
-   "id": "bb209c99aaf50b1f",
-   "title": "Graduate In Training, Software development, Vanderbijlpark (S4-GI)",
-   "company": "ArcelorMittal South Africa",
-   "sector": "Manufacturing & FMCG",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "IT",
-    "Commerce"
-   ],
-   "closing_date": "2026-12-22",
-   "posted_date": null,
-   "url": "https://arcelormittalsa.ci.hr/applicant/index.php?controller=Listings&method=view&listingid=eca94156-f578-418f-81b6-a5a86979022f",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "confidence": "high"
-  },
-  {
-   "id": "c4f7854570283a23",
-   "title": "Junior Accountant - Sobert",
-   "company": "Clicks Group",
-   "sector": "Retail",
+   "id": "30ba3243284b6d63",
+   "title": "Assistant: Technical",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
    "location": "",
    "province": "",
    "job_type": "Entry-level",
    "faculties": [
     "Commerce"
    ],
-   "closing_date": "2026-12-15",
+   "closing_date": "2026-12-14",
    "posted_date": null,
-   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=c8cbb2c4-6322-4dc9-954f-bb5dc3940f99",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "confidence": "high"
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Highveld-Assistant-Technical-Tric-Barney-Mol/1465231333/",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "confidence": "check"
   },
   {
-   "id": "7d15533d23f003d6",
+   "id": "1860ff118e473529",
+   "title": "Industrial Site Base Emergency Care Technician",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health"
+   ],
+   "closing_date": "2026-12-24",
+   "posted_date": null,
+   "url": "https://careers.mediclinic.com/ER24/job/ER24-SBMS-Glencore-Marefe-Stee-Industrial-Site-Base-Emergency-Care-Technician-Limp-Witkoppen/1464908733/",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "confidence": "check"
+  },
+  {
+   "id": "41863282a01d02c7",
    "title": "Junior Fund Accountant",
    "company": "Public Investment Corporation (PIC)",
    "sector": "Banking & Finance",
@@ -52,27 +51,9 @@
    ],
    "closing_date": null,
    "posted_date": null,
-   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-10T05%3A05%3A56Z&ske=2026-12-10T07%3A35%3A56Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-10T05%3A00%3A56Z&se=2026-12-10T07%3A35%3A56Z&sr=b&sp=r&sig=9%2Bgq8jkLXeJqj1ZXfzelNL1cmFxoQqyb28dRQLEC%2BEw%3D",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "confidence": "high"
-  },
-  {
-   "id": "becc4d4bac524178",
-   "title": "Commerce Graduates",
-   "company": "Takealot Group",
-   "sector": "Technology",
-   "location": "Cape Town",
-   "province": "Western Cape",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8440643",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-11T04%3A59%3A31Z&ske=2026-12-11T07%3A29%3A31Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-11T04%3A54%3A31Z&se=2026-12-11T07%3A29%3A31Z&sr=b&sp=r&sig=vO9yrabn%2Fs0UoiWcCDEYHL78sQEaL99Z7rgeKN91%2FU4%3D",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "confidence": "high"
   }
  ]
