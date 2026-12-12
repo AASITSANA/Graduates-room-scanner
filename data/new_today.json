@@ -1,10 +1,176 @@
 {
- "date": "2026-12-11",
- "count": 3,
+ "date": "2026-12-12",
+ "count": 12,
  "jobs": [
   {
-   "id": "30ba3243284b6d63",
-   "title": "Assistant: Technical",
+   "id": "a0b0fae21be0cf0d",
+   "title": "Internship Programme",
+   "company": "African Rainbow Minerals (ARM)",
+   "sector": "Mining & Resources",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "All faculties"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://www.arm.co.za/pdf/careers/northern-cape/black-rock-mine/internship-programme.pdf",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "4140016c469cf3cf",
+   "title": "Youth Development Programme",
+   "company": "Armscor",
+   "sector": "Development Finance & Research",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "IT"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://armscor.co.za/internship/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "7673787255d3eecc",
+   "title": "View internships",
+   "company": "Armscor",
+   "sector": "Development Finance & Research",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "All faculties"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://armscor.co.za/wp-content/uploads/2026/01/TDP-Advert-2026.pdf",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "ccc3e83f48889d09",
+   "title": "Agent: Credit Rehabilitation",
+   "company": "Capitec Bank",
+   "sector": "Banking & Finance",
+   "location": "Johannesburg, ZA",
+   "province": "Gauteng",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce",
+    "IT",
+    "Humanities"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-12-11",
+   "url": "https://careers.capitecbank.co.za/job/Johannesburg-Agent-Credit-Rehabilitation/1465494133/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "check"
+  },
+  {
+   "id": "2df9807e480e6cf3",
+   "title": "Sous Chef (Junior)",
+   "company": "Discovery",
+   "sector": "Insurance & Investment",
+   "location": "Sandton - 1 Discovery Place, GP, ZA, 2196",
+   "province": "Gauteng",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce",
+    "Health",
+    "Humanities"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-12-11",
+   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Sous-Chef-%28Junior%29-GP-2196/1465317033/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "d1ab6676614d7c0c",
+   "title": "Internships",
+   "company": "MICT SETA",
+   "sector": "SETA",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "IT"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://mict.org.za/internships/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "177fffcade287aba",
+   "title": "Work Integrated Learning (WIL)",
+   "company": "MICT SETA",
+   "sector": "SETA",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://mict.org.za/work-integrated-learning-wil/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "04378c46b107feaa",
+   "title": "Scanner Operator-Accounts",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health"
+   ],
+   "closing_date": "2026-12-16",
+   "posted_date": null,
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Muelmed-Scanner-Operator-Accounts-Arca-Pretorius/1465337733/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "check"
+  },
+  {
+   "id": "e3fcfe0f9c226559",
+   "title": "Human Resource Intern",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2026-12-18",
+   "posted_date": null,
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Worcester-Human-Resource-Intern-Worc-Fairbairn/1465519833/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "a75eca398a6fe39d",
+   "title": "Technical Assistant",
    "company": "Mediclinic Southern Africa",
    "sector": "Health & Pharma",
    "location": "",
@@ -15,31 +181,13 @@
    ],
    "closing_date": "2026-12-14",
    "posted_date": null,
-   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Highveld-Assistant-Technical-Tric-Barney-Mol/1465231333/",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Highveld-Technical-Assistant-Tric-Barney-Mol/1465231333/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
    "confidence": "check"
   },
   {
-   "id": "1860ff118e473529",
-   "title": "Industrial Site Base Emergency Care Technician",
-   "company": "Mediclinic Southern Africa",
-   "sector": "Health & Pharma",
-   "location": "",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Health"
-   ],
-   "closing_date": "2026-12-24",
-   "posted_date": null,
-   "url": "https://careers.mediclinic.com/ER24/job/ER24-SBMS-Glencore-Marefe-Stee-Industrial-Site-Base-Emergency-Care-Technician-Limp-Witkoppen/1464908733/",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "confidence": "check"
-  },
-  {
-   "id": "41863282a01d02c7",
+   "id": "558d6907d59aac5e",
    "title": "Junior Fund Accountant",
    "company": "Public Investment Corporation (PIC)",
    "sector": "Banking & Finance",
@@ -51,9 +199,29 @@
    ],
    "closing_date": null,
    "posted_date": null,
-   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-11T04%3A59%3A31Z&ske=2026-12-11T07%3A29%3A31Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-11T04%3A54%3A31Z&se=2026-12-11T07%3A29%3A31Z&sr=b&sp=r&sig=vO9yrabn%2Fs0UoiWcCDEYHL78sQEaL99Z7rgeKN91%2FU4%3D",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "url": "https://www.pic.gov.za/documents/publications/380/9731dc438ed8443fb69944914496f072.pdf?skoid=40adc226-5a3c-4239-8285-b3a7262de2ed&sktid=06fdb25e-a78c-4818-a304-562007fd761b&skt=2026-12-12T04%3A52%3A10Z&ske=2026-12-12T07%3A22%3A10Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-12-12T04%3A47%3A10Z&se=2026-12-12T07%3A22%3A10Z&sr=b&sp=r&sig=qbAyEe9ob3j%2FJVWJJrqi4bLrRmbtOxJ%2BvxaQSKVTvHI%3D",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "confidence": "high"
+  },
+  {
+   "id": "2541fbe77e6603fc",
+   "title": "GRADUATES",
+   "company": "WBHO",
+   "sector": "Engineering & Built Environment",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "Built Environment",
+    "Engineering",
+    "Science"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://www.wbho.co.za/careers-and-students/",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
    "confidence": "high"
   }
  ]
