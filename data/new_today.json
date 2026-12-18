@@ -1,5 +1,100 @@
 {
- "date": "2026-12-17",
- "count": 0,
- "jobs": []
+ "date": "2026-12-18",
+ "count": 5,
+ "jobs": [
+  {
+   "id": "bb209c99aaf50b1f",
+   "title": "Graduate In Training, Software development, Vanderbijlpark (S4-GI)",
+   "company": "ArcelorMittal South Africa",
+   "sector": "Manufacturing & FMCG",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "IT",
+    "Commerce"
+   ],
+   "closing_date": "2026-12-22",
+   "posted_date": null,
+   "url": "https://arcelormittalsa.ci.hr/applicant/index.php?controller=Listings&method=view&listingid=eca94156-f578-418f-81b6-a5a86979022f",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "confidence": "high"
+  },
+  {
+   "id": "43fa518d7d55e54d",
+   "title": "Junior Contact Centre Consultant (CDM) - FTC",
+   "company": "Clicks Group",
+   "sector": "Retail",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health",
+    "IT"
+   ],
+   "closing_date": "2026-12-23",
+   "posted_date": null,
+   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=a2488b6f-c648-48c7-9c5a-d820928a304f",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "confidence": "high"
+  },
+  {
+   "id": "7192354d5c95e25e",
+   "title": "Pharmacist",
+   "company": "Mediclinic Southern Africa",
+   "sector": "Health & Pharma",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Health"
+   ],
+   "closing_date": "2026-12-27",
+   "posted_date": null,
+   "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Legae-Pharmacist-Mabo-Molefe-Mak/1467207533/",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "confidence": "check"
+  },
+  {
+   "id": "d92e922b36748fd9",
+   "title": "Commercial Analyst (Telco Products) Mr Price Money",
+   "company": "Mr Price Group",
+   "sector": "Retail",
+   "location": "Durban, Kwazulu Natal, South Africa",
+   "province": "KwaZulu-Natal",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce",
+    "IT"
+   ],
+   "closing_date": "2027-01-30",
+   "posted_date": "2026-12-17",
+   "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5996",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "confidence": "check"
+  },
+  {
+   "id": "360788c43c7b6960",
+   "title": "Supply Chain Coordinator",
+   "company": "Takealot Group",
+   "sector": "Technology",
+   "location": "Cape Town",
+   "province": "Western Cape",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce",
+    "IT"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-11-09",
+   "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8364212",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "confidence": "check"
+  }
+ ]
 }
