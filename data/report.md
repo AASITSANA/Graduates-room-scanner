@@ -1,38 +1,38 @@
-# Scan report – 2026-12-19T03:58:05+00:00
+# Scan report – 2026-12-20T03:57:58+00:00
 
 - Companies in this run: 218
 - Scanned OK: 157 | Errors: 10 | Skipped (no platform yet): 51
-- Graduate jobs live: 75 | New today: 13
+- Graduate jobs live: 74 | New today: 1
 - AI check: off
 
 | Company | Platform | Jobs found | Graduate jobs kept | Status |
 |---|---|---|---|---|
-| AECI | successfactors | 5 | 0 | ok in 2s |
+| AECI | successfactors | 5 | 0 | ok in 3s |
 | AECOM | html | 1 | 0 | ok in 3s |
 | AVI Limited |  | - | - | skipped: no platform/feed yet |
-| Absa | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='absa.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/absa/ABSAcareersite/jobs (Caused by ResponseError('to |
+| Absa | workday | 59 | 1 | ok in 384s |
 | Accenture | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='accenture.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/accenture/AccentureCareers/jobs (Caused by Res |
 | Adams & Adams | html | 0 | 0 | ok in 3s |
-| Adapt IT | html | 1 | 1 | ok in 5s |
+| Adapt IT | html | 1 | 1 | ok in 6s |
 | Adcock Ingram | html | 0 | 0 | ok in 8s |
 | African Bank |  | - | - | skipped: no platform/feed yet |
 | African Rainbow Minerals (ARM) | html | 2 | 2 | ok in 5s |
 | Airports Company South Africa (ACSA) | oracle | 0 | 0 | ok in 1s |
-| Alexander Forbes | html | 0 | 0 | ok in 2s |
+| Alexander Forbes | html | 0 | 0 | ok in 3s |
 | Allan Gray | html | 0 | 0 | ok in 6s |
-| Altron | html | 0 | 0 | ok in 8s |
-| Amazon / AWS South Africa | html | 0 | 0 | ok in 10s |
+| Altron | html | 0 | 0 | ok in 7s |
+| Amazon / AWS South Africa | html | 0 | 0 | ok in 9s |
 | Anglo American |  | - | - | skipped: no platform/feed yet |
 | AngloGold Ashanti | successfactors | 11 | 0 | ok in 2s |
 | ArcelorMittal South Africa | html | 2 | 1 | ok in 7s |
-| Armscor | html | 2 | 2 | ok in 10s |
+| Armscor | html | 2 | 2 | ok in 9s |
 | Aspen Pharmacare | html | 0 | 0 | ok in 3s |
 | Astral Foods | html | 0 | 0 | ok in 46s |
-| Astron Energy | workday | 2 | 0 | ok in 28s |
+| Astron Energy | workday | 2 | 0 | ok in 1s |
 | Auditor-General South Africa (AGSA) | html | 1 | 1 | ok in 10s |
 | BANKSETA | html | 0 | 0 | ok in 7s |
-| BBD | html | 1 | 1 | ok in 10s |
-| BDO South Africa | html | 0 | 0 | ok in 7s |
+| BBD | html | 1 | 1 | ok in 7s |
+| BDO South Africa | html | 0 | 0 | ok in 8s |
 | BMW South Africa |  | - | - | skipped: no platform/feed yet |
 | Bain & Company | html | 1 | 0 | ok in 4s |
 | Baker McKenzie Johannesburg | html | 0 | 0 | ok in 2s |
@@ -40,49 +40,49 @@
 | Bidvest Group | html | 0 | 0 | ok in 4s |
 | Bosch South Africa |  | - | - | skipped: no platform/feed yet |
 | Boston Consulting Group (BCG) | html | 1 | 0 | ok in 47s |
-| Bowmans | html | 1 | 1 | ok in 4s |
-| Brand South Africa | html | 0 | 0 | ok in 2s |
+| Bowmans | html | 1 | 1 | ok in 5s |
+| Brand South Africa | html | 0 | 0 | ok in 3s |
 | Bureau for Economic Research (BER) with SARB |  | - | - | skipped: no platform/feed yet |
 | CIPC | html | 0 | 0 | ok in 3s |
 | CSIR | html | 2 | 2 | ok in 6s |
 | Capitec Bank | successfactors | 1 | 0 | ok in 2s |
-| Cell C | html | 0 | 0 | ok in 8s |
+| Cell C | html | 0 | 0 | ok in 9s |
 | Citi South Africa | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='citi.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/citi/2/jobs (Caused by ResponseError('too many 429 er |
 | City of Cape Town | html | 1 | 1 | ok in 7s |
 | City of Ekurhuleni |  | - | - | skipped: no platform/feed yet |
 | City of Johannesburg |  | - | - | skipped: no platform/feed yet |
 | City of Tshwane |  | - | - | skipped: no platform/feed yet |
 | Clickatell | workable | 0 | 0 | ok in 0s |
-| Clicks Group | html | 4 | 4 | ok in 8s |
+| Clicks Group | html | 4 | 4 | ok in 9s |
 | Cliffe Dekker Hofmeyr | html | 2 | 1 | ok in 4s |
 | Clover | html | 0 | 0 | ok in 3s |
 | Coca-Cola Beverages South Africa (CCBSA) |  | - | - | skipped: no platform/feed yet |
-| Colgate-Palmolive South Africa | successfactors | 0 | 0 | ok in 1s |
+| Colgate-Palmolive South Africa | successfactors | 0 | 0 | ok in 0s |
 | Competition Commission | html | 0 | 0 | ok in 5s |
 | Coronation Fund Managers | html | 0 | 0 | ok in 4s |
 | DHL |  | - | - | skipped: no platform/feed yet |
 | DIRCO (International Relations & Cooperation) | successfactors | 0 | 0 | ok in 1s |
-| DP World / Imperial Logistics | oracle | 523 | 0 | ok in 129s |
-| DPSA (Public Service vacancy circulars) | dpsa | 0 | 0 | ok in 5s |
+| DP World / Imperial Logistics | oracle | 520 | 0 | ok in 124s |
+| DPSA (Public Service vacancy circulars) | dpsa | 0 | 0 | ok in 6s |
 | De Beers |  | - | - | skipped: no platform/feed yet |
 | Deloitte | smartrecruiters | 14 | 1 | ok in 0s |
-| Department of Science Technology & Innovation (DSTI) | html | 0 | 0 | ok in 7s |
-| Department of Trade Industry & Competition (dtic) | html | 1 | 1 | ok in 13s |
+| Department of Science Technology & Innovation (DSTI) | html | 0 | 0 | ok in 8s |
+| Department of Trade Industry & Competition (dtic) | html | 1 | 1 | ok in 11s |
 | Derivco |  | - | - | skipped: no platform/feed yet |
 | Development Bank of Southern Africa (DBSA) | html | 0 | 0 | ok in 3s |
 | Dis-Chem |  | - | - | skipped: no platform/feed yet |
-| Discovery | successfactors | 63 | 6 | ok in 48s |
+| Discovery | successfactors | 63 | 6 | ok in 47s |
 | ENSafrica | successfactors | 0 | 0 | ok in 5s |
-| EPI-USE | html | 0 | 0 | ok in 6s |
+| EPI-USE | html | 0 | 0 | ok in 7s |
 | EY | html | 0 | 0 | ok in 5s |
-| Electoral Commission (IEC) | html | 0 | 0 | ok in 5s |
+| Electoral Commission (IEC) | html | 0 | 0 | ok in 4s |
 | Electrum | html | 0 | 0 | ok in 5s |
-| Engen | html | 0 | 0 | ok in 3s |
-| Entelect | html | 1 | 1 | ok in 10s |
-| Eskom | html | 0 | 0 | ok in 4s |
-| Exxaro | html | 0 | 0 | ok in 6s |
+| Engen | html | 0 | 0 | ok in 4s |
+| Entelect | html | 1 | 1 | ok in 9s |
+| Eskom | html | 0 | 0 | ok in 5s |
+| Exxaro | html | 0 | 0 | ok in 7s |
 | FASSET | html | 0 | 0 | ok in 2s |
-| FDM Group | html | 0 | 0 | ok in 7s |
+| FDM Group | html | 0 | 0 | ok in 6s |
 | FNB (FirstRand) | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='firstrand.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/firstrand/FRB/jobs (Caused by ResponseError('too |
 | FSCA | html | 0 | 0 | ok in 6s |
 | Ford Motor Company of Southern Africa |  | - | - | skipped: no platform/feed yet |
@@ -91,65 +91,65 @@
 | GIBB | html | 0 | 0 | ok in 4s |
 | Gauteng Provincial Government |  | - | - | skipped: no platform/feed yet |
 | Genesis Analytics | html | 0 | 0 | ok in 5s |
-| Glencore | workday | 34 | 2 | ok in 213s |
+| Glencore | workday | 32 | 0 | ok in 200s |
 | Gold Fields |  | - | - | skipped: no platform/feed yet |
 | Google South Africa | html | 0 | 0 | ok in 3s |
 | Grant Thornton | html | 0 | 0 | ok in 4s |
-| Grindrod | html | 0 | 0 | ok in 8s |
+| Grindrod | html | 0 | 0 | ok in 9s |
 | Growthpoint Properties | html | 0 | 0 | ok in 47s |
 | HSRC | html | 1 | 1 | ok in 14s |
-| Harambee Youth Employment Accelerator | html | 0 | 0 | ok in 30s |
-| Harmony Gold | html | 1 | 0 | ok in 3s |
+| Harambee Youth Employment Accelerator | html | 0 | 0 | ok in 10s |
+| Harmony Gold | html | 1 | 0 | ok in 8s |
 | Hatch | successfactors | 33 | 7 | ok in 17s |
 | Heineken Beverages South Africa |  | - | - | skipped: no platform/feed yet |
-| Hollard | html | 0 | 0 | ok in 6s |
+| Hollard | html | 0 | 0 | ok in 7s |
 | Huawei South Africa | html | 0 | 0 | ok in 9s |
-| IBM South Africa | html | 1 | 0 | ok in 48s |
+| IBM South Africa | html | 1 | 0 | ok in 47s |
 | Illovo Sugar |  | - | - | skipped: no platform/feed yet |
 | Impala Platinum (Implats) | html | 1 | 0 | ok in 7s |
 | Industrial Development Corporation (IDC) | html | 0 | 0 | ok in 3s |
 | Investec |  | - | - | skipped: no platform/feed yet |
 | JSE |  | - | - | skipped: no platform/feed yet |
 | KPMG | html | 1 | 1 | ok in 5s |
-| Kearney | html | 0 | 0 | ok in 5s |
-| Khanyisa Real Systems (KRS) | html | 0 | 0 | ok in 5s |
+| Kearney | html | 0 | 0 | ok in 10s |
+| Khanyisa Real Systems (KRS) | html | 0 | 0 | ok in 6s |
 | Kumba Iron Ore |  | - | - | skipped: no platform/feed yet |
-| L'Oréal South Africa | html | 7 | 0 | ok in 8s |
-| Land Bank | html | 0 | 0 | ok in 4s |
+| L'Oréal South Africa | html | 7 | 0 | ok in 10s |
+| Land Bank | html | 0 | 0 | ok in 3s |
 | Life Healthcare | html | 0 | 0 | ok in 6s |
-| Liquid Intelligent Technologies | html | 0 | 0 | ok in 12s |
-| MICT SETA | html | 3 | 2 | ok in 20s |
+| Liquid Intelligent Technologies | html | 0 | 0 | ok in 11s |
+| MICT SETA | html | 3 | 2 | ok in 22s |
 | MTN South Africa | html | 0 | 0 | ok in 3s |
-| Maersk | html | 1 | 0 | ok in 48s |
+| Maersk | html | 1 | 0 | ok in 50s |
 | Marsh | html | 1 | 0 | ok in 7s |
 | Massmart (Walmart) |  | - | - | skipped: no platform/feed yet |
 | McKinsey & Company |  | - | - | skipped: no platform/feed yet |
 | Mecer Inter-Ed |  | - | - | skipped: no platform/feed yet |
-| Media24 | html | 0 | 0 | ok in 23s |
-| Mediclinic Southern Africa | successfactors | 110 | 3 | ok in 98s |
+| Media24 | html | 0 | 0 | ok in 5s |
+| Mediclinic Southern Africa | successfactors | 106 | 3 | ok in 95s |
 | Mercedes-Benz South Africa |  | - | - | skipped: no platform/feed yet |
 | Microsoft South Africa | html | 0 | 0 | ok in 6s |
 | Mimecast |  | - | - | skipped: no platform/feed yet |
 | Mintek | html | 0 | 0 | ok in 2s |
-| Momentum Group | html | 0 | 0 | ok in 6s |
-| Mondi | html | 2 | 0 | ok in 4s |
-| Motus Holdings | html | 0 | 0 | ok in 5s |
-| Mr Price Group | oracle | 59 | 3 | ok in 26s |
+| Momentum Group | html | 0 | 0 | ok in 7s |
+| Mondi | html | 2 | 0 | ok in 5s |
+| Motus Holdings | html | 0 | 0 | ok in 6s |
+| Mr Price Group | oracle | 57 | 3 | ok in 25s |
 | MultiChoice | html | 0 | 0 | ok in 5s |
 | NHLS | html | 0 | 0 | ok in 12s |
 | NTT DATA South Africa |  | - | - | skipped: no platform/feed yet |
 | Naspers / Prosus |  | - | - | skipped: no platform/feed yet |
 | National Empowerment Fund (NEF) | html | 0 | 0 | ok in 3s |
 | National Research Foundation (NRF) | html | 0 | 0 | ok in 9s |
-| National Treasury | html | 1 | 0 | ok in 10s |
+| National Treasury | html | 1 | 0 | ok in 11s |
 | National Youth Development Agency (NYDA) | html | 0 | 0 | ok in 4s |
-| Necsa | html | 0 | 0 | ok in 5s |
+| Necsa | html | 0 | 0 | ok in 6s |
 | Nedbank | html | 0 | 0 | ok in 5s |
 | Nestlé East & Southern Africa |  | - | - | skipped: no platform/feed yet |
 | Netcare | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='netcare.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/netcare/Netcareexternal/jobs (Caused by Response |
-| Nexia SAB&T | html | 0 | 0 | ok in 6s |
+| Nexia SAB&T | html | 0 | 0 | ok in 7s |
 | Ninety One |  | - | - | skipped: no platform/feed yet |
-| Northam Platinum | html | 0 | 0 | ok in 9s |
+| Northam Platinum | html | 0 | 0 | ok in 8s |
 | Norton Rose Fulbright South Africa | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='nrf.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nrf/External/jobs (Caused by ResponseError('too many 4 |
 | OUTsurance | smartrecruiters | 11 | 2 | ok in 0s |
 | Old Mutual | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='oldmutual.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/oldmutual/Old_Mutual_Careers/jobs (Caused by Res |
@@ -157,9 +157,9 @@
 | PPC | html | 0 | 0 | ok in 2s |
 | PPS | html | 0 | 0 | ok in 3s |
 | PRASA |  | - | - | skipped: no platform/feed yet |
-| PSG Financial Services | html | 0 | 0 | ok in 6s |
-| Parliament of South Africa | html | 1 | 1 | ok in 11s |
-| Pepkor | html | 0 | 0 | ok in 4s |
+| PSG Financial Services | html | 0 | 0 | ok in 7s |
+| Parliament of South Africa | html | 1 | 1 | ok in 12s |
+| Pepkor | html | 0 | 0 | ok in 3s |
 | PepsiCo South Africa | html | - | - | ERROR ConnectTimeout: HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pepsi |
 | Pick n Pay | html | 0 | 0 | ok in 2s |
 | Premier FMCG | html | 0 | 0 | ok in 3s |
@@ -169,46 +169,46 @@
 | PwC | html | 4 | 4 | ok in 7s |
 | RCL Foods | html | 1 | 0 | ok in 8s |
 | Rand Water |  | - | - | skipped: no platform/feed yet |
-| Raubex Group | html | 0 | 0 | ok in 5s |
-| Redefine Properties | html | 0 | 0 | ok in 46s |
+| Raubex Group | html | 0 | 0 | ok in 4s |
+| Redefine Properties | html | 0 | 0 | ok in 7s |
 | Retro Rabbit |  | - | - | skipped: no platform/feed yet |
-| SABC | html | 0 | 0 | ok in 5s |
+| SABC | html | 0 | 0 | ok in 6s |
 | SANParks |  | - | - | skipped: no platform/feed yet |
 | SANRAL | html | 0 | 0 | ok in 6s |
-| SANSA (SA National Space Agency) | html | 0 | 0 | ok in 5s |
+| SANSA (SA National Space Agency) | html | 0 | 0 | ok in 6s |
 | SITA |  | - | - | skipped: no platform/feed yet |
 | SPAR Group | html | 0 | 0 | ok in 4s |
 | Samancor Chrome | html | 0 | 0 | ok in 4s |
 | Samsung (Software Development Programme via Tshimologong) | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='sec.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sec/Samsung_Careers/jobs (Caused by ResponseError('too |
-| Sanlam | html | 0 | 0 | ok in 6s |
-| Santam | html | 0 | 0 | ok in 17s |
+| Sanlam | html | 0 | 0 | ok in 7s |
+| Santam | html | 0 | 0 | ok in 16s |
 | Sappi |  | - | - | skipped: no platform/feed yet |
 | Sasol | html | 0 | 0 | ok in 5s |
 | Sentech |  | - | - | skipped: no platform/feed yet |
-| Seriti Resources | html | 0 | 0 | ok in 3s |
+| Seriti Resources | html | 0 | 0 | ok in 5s |
 | Services SETA | html | 0 | 0 | ok in 5s |
-| Shoprite Group | html | 0 | 0 | ok in 3s |
-| Sibanye-Stillwater | html | 1 | 1 | ok in 4s |
-| South African Airways (SAA) | html | 1 | 1 | ok in 7s |
+| Shoprite Group | html | 0 | 0 | ok in 2s |
+| Sibanye-Stillwater | html | 1 | 1 | ok in 5s |
+| South African Airways (SAA) | html | 1 | 1 | ok in 8s |
 | South African Reserve Bank (SARB) | oracle | 5 | 0 | ok in 5s |
 | South African Revenue Service (SARS) | html | 0 | 0 | ok in 4s |
 | South32 |  | - | - | skipped: no platform/feed yet |
-| Standard Bank | smartrecruiters | 25 | 0 | ok in 0s |
+| Standard Bank | smartrecruiters | 19 | 0 | ok in 0s |
 | Stanlib |  | - | - | skipped: no platform/feed yet |
-| Statistics South Africa (Stats SA) | html | 0 | 0 | ok in 7s |
+| Statistics South Africa (Stats SA) | html | 0 | 0 | ok in 5s |
 | Super Group | html | 0 | 0 | ok in 3s |
-| Synthesis Software Technologies | html | 0 | 0 | ok in 17s |
+| Synthesis Software Technologies | html | 0 | 0 | ok in 16s |
 | TFG (The Foschini Group) |  | - | - | skipped: no platform/feed yet |
-| Takealot Group | greenhouse | 63 | 3 | ok in 3s |
+| Takealot Group | greenhouse | 63 | 3 | ok in 1s |
 | Telkom |  | - | - | skipped: no platform/feed yet |
 | The South African Breweries (AB InBev) | workday | 62 | 2 | ok in 55s |
 | Thungela Resources | smartrecruiters | 0 | 0 | ok in 0s |
-| Tiger Brands | workday | 52 | 2 | ok in 574s |
-| Toyota South Africa | successfactors | 1 | 0 | ok in 1s |
-| Transnet | html | 1 | 1 | ok in 7s |
+| Tiger Brands | workday | - | - | ERROR RetryError: HTTPSConnectionPool(host='tigerbrands.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/tigerbrands/TigerBrands/jobs (Caused by Resp |
+| Toyota South Africa | successfactors | 1 | 0 | ok in 2s |
+| Transnet | html | 1 | 1 | ok in 6s |
 | Truworths |  | - | - | skipped: no platform/feed yet |
 | TymeBank |  | - | - | skipped: no platform/feed yet |
-| Unilever South Africa | html | 1 | 0 | ok in 4s |
+| Unilever South Africa | html | 1 | 0 | ok in 5s |
 | Valterra Platinum (formerly Anglo American Platinum) | smartrecruiters | 6 | 0 | ok in 0s |
 | Vodacom | successfactors | 0 | 0 | ok in 1s |
 | Volkswagen Group South Africa | successfactors | 10 | 0 | ok in 9s |
@@ -216,12 +216,12 @@
 | WBHO | html | 1 | 1 | ok in 6s |
 | WSP Africa |  | - | - | skipped: no platform/feed yet |
 | Water Research Commission | html | 0 | 0 | ok in 7s |
-| Webber Wentzel | html | 1 | 1 | ok in 7s |
+| Webber Wentzel | html | 1 | 1 | ok in 10s |
 | Werksmans Attorneys | html | 1 | 1 | ok in 4s |
-| Woolworths | html | 0 | 0 | ok in 3s |
+| Woolworths | html | 0 | 0 | ok in 2s |
 | YES (Youth Employment Service) | html | 0 | 0 | ok in 3s |
-| Yoco | html | 0 | 0 | ok in 8s |
+| Yoco | html | 0 | 0 | ok in 7s |
 | Zutari |  | - | - | skipped: no platform/feed yet |
 | eThekwini Municipality |  | - | - | skipped: no platform/feed yet |
 | iOCO |  | - | - | skipped: no platform/feed yet |
-| merSETA | html | 2 | 2 | ok in 28s |
+| merSETA | html | 2 | 2 | ok in 27s |
