@@ -1,26 +1,7 @@
 {
- "updated_at": "2026-12-21T04:14:48+00:00",
- "count": 74,
+ "updated_at": "2026-12-22T04:07:51+00:00",
+ "count": 69,
  "jobs": [
-  {
-   "id": "4f9a017d9b3311bb",
-   "title": "Junior Graphic Designer Mr Price Sport",
-   "company": "Mr Price Group",
-   "sector": "Retail",
-   "location": "Durban, Kwazulu Natal, South Africa",
-   "province": "KwaZulu-Natal",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce",
-    "IT"
-   ],
-   "closing_date": "2026-12-21",
-   "posted_date": "2026-12-07",
-   "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5952",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
   {
    "id": "bb209c99aaf50b1f",
    "title": "Graduate In Training, Software development, Vanderbijlpark (S4-GI)",
@@ -37,26 +18,7 @@
    "posted_date": null,
    "url": "https://arcelormittalsa.ci.hr/applicant/index.php?controller=Listings&method=view&listingid=eca94156-f578-418f-81b6-a5a86979022f",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
-   "id": "43fa518d7d55e54d",
-   "title": "Junior Contact Centre Consultant (CDM) - FTC",
-   "company": "Clicks Group",
-   "sector": "Retail",
-   "location": "",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Health",
-    "IT"
-   ],
-   "closing_date": "2026-12-23",
-   "posted_date": null,
-   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=a2488b6f-c648-48c7-9c5a-d820928a304f",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -78,26 +40,6 @@
    "confidence": "high"
   },
   {
-   "id": "615a4c20ef068e5f",
-   "title": "Junior Technologist - Packaging",
-   "company": "Clicks Group",
-   "sector": "Retail",
-   "location": "",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce",
-    "IT",
-    "Law"
-   ],
-   "closing_date": "2026-12-24",
-   "posted_date": null,
-   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=cc8776c3-1457-4612-9e27-f607828c282d",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
    "id": "1860ff118e473529",
    "title": "Industrial Site Base Emergency Care Technician",
    "company": "Mediclinic Southern Africa",
@@ -112,44 +54,8 @@
    "posted_date": null,
    "url": "https://careers.mediclinic.com/ER24/job/ER24-SBMS-Glencore-Marefe-Stee-Industrial-Site-Base-Emergency-Care-Technician-Limp-Witkoppen/1464908733/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
-  },
-  {
-   "id": "44e4ae4ce6e9dc87",
-   "title": "Pharmacist Interns - The Crescent Phutaditjhaba",
-   "company": "Clicks Group",
-   "sector": "Retail",
-   "location": "",
-   "province": "",
-   "job_type": "Internship",
-   "faculties": [
-    "Health"
-   ],
-   "closing_date": "2026-12-25",
-   "posted_date": null,
-   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=d0ea3cca-5297-4066-99c1-e4625c39b7f9",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
-   "id": "5b1efdedfdf30800",
-   "title": "Pharmacist Interns(2027)-Clicks Rosebank Mall",
-   "company": "Clicks Group",
-   "sector": "Retail",
-   "location": "",
-   "province": "",
-   "job_type": "Internship",
-   "faculties": [
-    "Health"
-   ],
-   "closing_date": "2026-12-25",
-   "posted_date": null,
-   "url": "https://careers.clicksgroup.co.za/applicant/index.php?controller=Listings&method=view&listingid=7e5b6d6a-8a74-4a70-bd6e-1b59c3b8c216",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
   },
   {
    "id": "7192354d5c95e25e",
@@ -166,7 +72,7 @@
    "posted_date": null,
    "url": "https://careers.mediclinic.com/SouthernAfrica/job/Mediclinic-Legae-Pharmacist-Mabo-Molefe-Mak/1467207533/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -204,7 +110,7 @@
    "posted_date": null,
    "url": "https://careers.mediclinic.com/SouthernAfrica/job/Denmar-Specialist-Psychiatric-Pharmacist-%28Mental-Health%29-Gars-Lancelot-R/1465922333/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -223,7 +129,7 @@
    "posted_date": "2026-12-17",
    "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5996",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -260,7 +166,7 @@
    "posted_date": null,
    "url": "https://www.adaptit.com/careers#Learnerships",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -278,7 +184,7 @@
    "posted_date": null,
    "url": "https://www.arm.co.za/pdf/careers/limpopo/two-rivers/graduate-advert.pdf",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -296,7 +202,7 @@
    "posted_date": null,
    "url": "https://www.arm.co.za/pdf/careers/northern-cape/black-rock-mine/internship-programme.pdf",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -314,7 +220,7 @@
    "posted_date": null,
    "url": "https://armscor.co.za/internship/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -332,7 +238,7 @@
    "posted_date": null,
    "url": "https://armscor.co.za/wp-content/uploads/2026/01/TDP-Advert-2026.pdf",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -351,7 +257,7 @@
    "posted_date": null,
    "url": "https://www.agsa.co.za/careers/graduate-recruitment",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -371,7 +277,7 @@
    "posted_date": null,
    "url": "https://bbdsoftware.com/grad-programme/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -390,7 +296,7 @@
    "posted_date": null,
    "url": "https://bowmanslaw.com/graduate-recruitment/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -430,7 +336,7 @@
    "posted_date": null,
    "url": "https://www.csir.co.za/careers/students-graduates",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -450,7 +356,7 @@
    "posted_date": null,
    "url": "https://www.csir.co.za/careers/students-graduates/internships",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -468,7 +374,7 @@
    "posted_date": null,
    "url": "https://www.capetown.gov.za/city-connect/apply/jobs-and-opportunities/graduate-development-programme-for-engineers/#Heading0",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -487,7 +393,7 @@
    "posted_date": null,
    "url": "https://www.cliffedekkerhofmeyr.com/en/young-minds/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -506,7 +412,7 @@
    "posted_date": "2026-11-19",
    "url": "https://jobs.smartrecruiters.com/Deloitte6/744000162476969",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -525,7 +431,7 @@
    "posted_date": null,
    "url": "https://www.thedtic.gov.za/sectors-and-services-2/1-4-2-trade-and-export/export-development-and-promotion/national-exporter-development-programme-nedp/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -545,26 +451,26 @@
    "posted_date": "2026-12-18",
    "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Service-Consultant-GP-2196/1467672233/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
-   "id": "abb9bb67b43ce4ba",
-   "title": "JHB Insure Telesales Consultant - 1DP Sandton (Talent Pool)",
+   "id": "fd32d7f892088d91",
+   "title": "HVAC TVET Intern",
    "company": "Discovery",
    "sector": "Insurance & Investment",
    "location": "Sandton - 1 Discovery Place, GP, ZA, 2196",
    "province": "Gauteng",
-   "job_type": "Entry-level",
+   "job_type": "Internship",
    "faculties": [
-    "Commerce"
+    "Engineering"
    ],
    "closing_date": null,
-   "posted_date": "2026-12-08",
-   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-JHB-Insure-Telesales-Consultant-1DP-Sandton-%28Talent-Pool%29-GP-2196/1455511033/",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
-   "confidence": "check"
+   "posted_date": "2026-12-06",
+   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-HVAC-TVET-Intern-GP-2196/1463670433/",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-22",
+   "confidence": "high"
   },
   {
    "id": "c51344223905a269",
@@ -583,7 +489,7 @@
    "posted_date": "2026-12-11",
    "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Talent-Pool-Junior-Data-Scientist-GP-2196/1109525301/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -601,7 +507,7 @@
    "posted_date": "2026-12-07",
    "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Electrician-TVET-Intern-GP-2196/1463707233/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -621,26 +527,26 @@
    "posted_date": "2026-12-11",
    "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-Sous-Chef-%28Junior%29-GP-2196/1465317033/",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
-   "id": "fd32d7f892088d91",
-   "title": "HVAC TVET Intern",
+   "id": "abb9bb67b43ce4ba",
+   "title": "JHB Insure Telesales Consultant - 1DP Sandton (Talent Pool)",
    "company": "Discovery",
    "sector": "Insurance & Investment",
    "location": "Sandton - 1 Discovery Place, GP, ZA, 2196",
    "province": "Gauteng",
-   "job_type": "Internship",
+   "job_type": "Entry-level",
    "faculties": [
-    "Engineering"
+    "Commerce"
    ],
    "closing_date": null,
-   "posted_date": "2026-12-06",
-   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-HVAC-TVET-Intern-GP-2196/1463670433/",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
+   "posted_date": "2026-12-08",
+   "url": "https://careers.discovery.co.za/job/Sandton-1-Discovery-Place-JHB-Insure-Telesales-Consultant-1DP-Sandton-%28Talent-Pool%29-GP-2196/1455511033/",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-22",
+   "confidence": "check"
   },
   {
    "id": "8f14946edaaa94c9",
@@ -658,7 +564,7 @@
    "posted_date": null,
    "url": "https://culture.entelect.com/graduates",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -678,7 +584,43 @@
    "posted_date": null,
    "url": "https://hsrc.ac.za/hsrc-internship-programme/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "confidence": "high"
+  },
+  {
+   "id": "a081fdb35abfef0e",
+   "title": "Internship 2027: Designer - Mechanical Engineering",
+   "company": "Hatch",
+   "sector": "Engineering & Built Environment",
+   "location": "Johannesburg, Gauteng, ZA",
+   "province": "Gauteng",
+   "job_type": "Internship",
+   "faculties": [
+    "Engineering"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-12-15",
+   "url": "https://jobs.hatch.com/job/Johannesburg-Internship-2027-Designer-Mechanical-Engineering-Gaut/1458870700/",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
+   "confidence": "high"
+  },
+  {
+   "id": "068d442f15a1ee56",
+   "title": "Graduate Programme 2026 (Mechanical Engineering)",
+   "company": "Hatch",
+   "sector": "Engineering & Built Environment",
+   "location": "Johannesburg, Gauteng, ZA",
+   "province": "Gauteng",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "Engineering"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-12-04",
+   "url": "https://jobs.hatch.com/job/Johannesburg-Graduate-Programme-2026-%28Mechanical-Engineering%29-Gaut/1383025600/",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -696,7 +638,7 @@
    "posted_date": "2026-12-15",
    "url": "https://jobs.hatch.com/job/Johannesburg-Internship-2027-Designer-Electrical-Engineering-Gaut/1458868700/",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -715,44 +657,7 @@
    "posted_date": "2026-12-15",
    "url": "https://jobs.hatch.com/job/Johannesburg-Internship-2027-Designer-Civil%2C-Structural-&-Architectural-Gaut/1458870300/",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
-   "id": "a081fdb35abfef0e",
-   "title": "Internship 2027: Designer - Mechanical Engineering",
-   "company": "Hatch",
-   "sector": "Engineering & Built Environment",
-   "location": "Johannesburg, Gauteng, ZA",
-   "province": "Gauteng",
-   "job_type": "Internship",
-   "faculties": [
-    "Engineering"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-15",
-   "url": "https://jobs.hatch.com/job/Johannesburg-Internship-2027-Designer-Mechanical-Engineering-Gaut/1458870700/",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
-   "id": "95b8ea259991fa3a",
-   "title": "EOI - Graduate Programme 2026 (Chemical Engineer) 1",
-   "company": "Hatch",
-   "sector": "Engineering & Built Environment",
-   "location": "Johannesburg, Gauteng, ZA",
-   "province": "Gauteng",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "Engineering",
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-11-25",
-   "url": "https://jobs.hatch.com/job/Johannesburg-EOI-Graduate-Programme-2026-%28Chemical-Engineer%29-1-Gaut/1434223900/",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -771,7 +676,26 @@
    "posted_date": "2026-11-25",
    "url": "https://jobs.hatch.com/job/Johannesburg-EOI-Graduate-Programme-2026-%28Chemical-Engineer%29-Gaut/1434224100/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "confidence": "high"
+  },
+  {
+   "id": "95b8ea259991fa3a",
+   "title": "EOI - Graduate Programme 2026 (Chemical Engineer) 1",
+   "company": "Hatch",
+   "sector": "Engineering & Built Environment",
+   "location": "Johannesburg, Gauteng, ZA",
+   "province": "Gauteng",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "Engineering",
+    "Commerce"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-11-25",
+   "url": "https://jobs.hatch.com/job/Johannesburg-EOI-Graduate-Programme-2026-%28Chemical-Engineer%29-1-Gaut/1434223900/",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -789,25 +713,7 @@
    "posted_date": "2026-12-04",
    "url": "https://jobs.hatch.com/job/Johannesburg-Graduate-Programme-2026-%28Electrical-Engineering%29-Gaut/1383024700/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
-   "confidence": "high"
-  },
-  {
-   "id": "068d442f15a1ee56",
-   "title": "Graduate Programme 2026 (Mechanical Engineering)",
-   "company": "Hatch",
-   "sector": "Engineering & Built Environment",
-   "location": "Johannesburg, Gauteng, ZA",
-   "province": "Gauteng",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "Engineering"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-04",
-   "url": "https://jobs.hatch.com/job/Johannesburg-Graduate-Programme-2026-%28Mechanical-Engineering%29-Gaut/1383025600/",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -825,7 +731,7 @@
    "posted_date": null,
    "url": "https://kpmg.com/za/en/careers/graduate-opportunities.html",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -843,7 +749,7 @@
    "posted_date": null,
    "url": "https://mict.org.za/internships/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -861,7 +767,7 @@
    "posted_date": null,
    "url": "https://mict.org.za/work-integrated-learning-wil/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -879,7 +785,7 @@
    "posted_date": "2024-07-23",
    "url": "https://fa-etyi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1306",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -951,7 +857,7 @@
    "posted_date": "2026-12-18",
    "url": "https://jobs.smartrecruiters.com/OUTsurance/744000167851940",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -969,7 +875,7 @@
    "posted_date": "2026-12-18",
    "url": "https://jobs.smartrecruiters.com/OUTsurance/744000167850039",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -988,7 +894,7 @@
    "posted_date": null,
    "url": "https://www.parliament.gov.za/careers-parliament#graduate",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1024,7 +930,7 @@
    "posted_date": null,
    "url": "https://www.pic.gov.za/youthdevprog",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1042,7 +948,7 @@
    "posted_date": null,
    "url": "https://www.pic.gov.za/graduate",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1062,7 +968,7 @@
    "posted_date": null,
    "url": "https://pwcza-graduate.erecruit.co/candidateapp/Jobs/Categories/Assurance_Graduate_Programmes/fa07e28b035f44e5827723d15d3aa799",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1082,7 +988,7 @@
    "posted_date": null,
    "url": "https://pwcza-graduate.erecruit.co/candidateapp/Jobs/Categories/Deals_Graduate_Programmes/53ca4bf34aad463399569ef5d43b604f",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1102,7 +1008,7 @@
    "posted_date": null,
    "url": "https://pwcza-graduate.erecruit.co/candidateapp/Jobs/Categories/Internal_Firm_Services_(IFS)_Graduate_Programmes/2e57a45d8be64b4e87491ef9c29e368f",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1122,7 +1028,7 @@
    "posted_date": null,
    "url": "https://pwcza-graduate.erecruit.co/candidateapp/Jobs/Categories/Tax_Graduate_Programmes/c0e90073ccc84bdbba5cfd6481a9c378",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1142,7 +1048,7 @@
    "posted_date": null,
    "url": "https://www.sibanyestillwater.com/careers/south-africa/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1160,7 +1066,7 @@
    "posted_date": null,
    "url": "https://www.flysaa.com/about-us/leading-carrier/careers/youth-development",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1179,7 +1085,7 @@
    "posted_date": "2026-11-24",
    "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8411150",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1197,7 +1103,7 @@
    "posted_date": "2026-08-27",
    "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8161195",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1216,7 +1122,7 @@
    "posted_date": "2026-11-09",
    "url": "https://job-boards.greenhouse.io/takealotcom/jobs/8364212",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -1234,7 +1140,7 @@
    "posted_date": "2023-11-24",
    "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/VOPS-Caledon/Apprentice-Electrical_30054466",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1253,7 +1159,7 @@
    "posted_date": "2023-03-16",
    "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Newlands-Brewery/RAW-MATERIALS-CONTROLLER_30040016",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "check"
   },
   {
@@ -1291,7 +1197,7 @@
    "posted_date": null,
    "url": "https://www.transnet.net/YouthDevelopmentProgrammes",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1311,7 +1217,7 @@
    "posted_date": null,
    "url": "https://www.wbho.co.za/careers-and-students/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1329,7 +1235,7 @@
    "posted_date": null,
    "url": "https://www.webberwentzel.com/careers#early",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1347,7 +1253,7 @@
    "posted_date": null,
    "url": "https://werksmans.com/graduates/candidate-attorney-programme/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1365,7 +1271,7 @@
    "posted_date": null,
    "url": "https://www.merseta.org.za/wp-content/uploads/2022/07/merSETA-Intern-Application-Form_.pdf",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   },
   {
@@ -1383,7 +1289,7 @@
    "posted_date": null,
    "url": "http://roi.merseta.org.za/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "confidence": "high"
   }
  ]
