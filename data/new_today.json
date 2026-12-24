@@ -1,5 +1,299 @@
 {
- "date": "2026-12-23",
- "count": 0,
- "jobs": []
+ "date": "2026-12-24",
+ "count": 16,
+ "jobs": [
+  {
+   "id": "4140016c469cf3cf",
+   "title": "Youth Development Programme",
+   "company": "Armscor",
+   "sector": "Development Finance & Research",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "IT"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://armscor.co.za/internship/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "7673787255d3eecc",
+   "title": "View internships",
+   "company": "Armscor",
+   "sector": "Development Finance & Research",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "All faculties"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://armscor.co.za/wp-content/uploads/2026/01/TDP-Advert-2026.pdf",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "5af2de27060cbeba",
+   "title": "Law Graduates",
+   "company": "Bowmans",
+   "sector": "Law",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "IT",
+    "Law"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://bowmanslaw.com/graduate-recruitment/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "d1ab6676614d7c0c",
+   "title": "Internships",
+   "company": "MICT SETA",
+   "sector": "SETA",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "IT"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://mict.org.za/internships/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "177fffcade287aba",
+   "title": "Work Integrated Learning (WIL)",
+   "company": "MICT SETA",
+   "sector": "SETA",
+   "location": "",
+   "province": "",
+   "job_type": "Entry-level",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://mict.org.za/work-integrated-learning-wil/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "fea30de1a8a88213",
+   "title": "Internships",
+   "company": "Sibanye-Stillwater",
+   "sector": "Mining & Resources",
+   "location": "",
+   "province": "",
+   "job_type": "Internship",
+   "faculties": [
+    "Health",
+    "Commerce",
+    "Engineering"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://www.sibanyestillwater.com/careers/south-africa/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "dc4c3abdde630c6d",
+   "title": "CIB Marketing Internship Programme",
+   "company": "Standard Bank",
+   "sector": "Banking & Finance",
+   "location": "Johannesburg, GP, za",
+   "province": "Gauteng",
+   "job_type": "Internship",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": null,
+   "posted_date": "2026-12-23",
+   "url": "https://jobs.smartrecruiters.com/StandardBankGroup/744000168696739",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "6958a56284ba377e",
+   "title": "Sales Trainee - North West",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "SAB Potchefstroom Depot, South Africa",
+   "province": "North West",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/SAB-Potchefstroom-Depot/DynamX-Sales-Trainee-Programme---North-West_30104775-1",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "2a3b04af572864cd",
+   "title": "Sales Trainee - KwaZulu-Natal",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "Prospecton Brewery, South Africa",
+   "province": "",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Prospecton-Brewery/DynamX-Sales-Trainee-Programme---KwaZulu-Natal_30104771",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "056b830d8ef51fbf",
+   "title": "Sales Trainee - Northern Cape",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "SAB Kimberley Depot, South Africa",
+   "province": "Northern Cape",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/SAB-Kimberley-Depot/DynamX-Sales-Trainee-Programme---Northern-Cape_30104766",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "f28497fdc20023d0",
+   "title": "Sales Trainee - Eastern Cape",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "SAB Port Elizabeth, South Africa",
+   "province": "Eastern Cape",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/SAB-Port-Elizabeth/DynamX-Sales-Trainee-Programme---Eastern-Cape_30104763-1",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "55cb2f1a76f8be0e",
+   "title": "Sales Trainee - Western Cape",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "Cape, South Africa",
+   "province": "",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Cape/DynamX-Sales-Trainee-Programme---Western-Cape_30104761",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "5e303de84fd7c41e",
+   "title": "Sales Trainee - Mpumalanga",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "SAB Witbank Depot, South Africa",
+   "province": "Mpumalanga",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/SAB-Witbank-Depot/DynamX-Sales-Trainee-Programme---Mpumalanga_30104774",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "a14f3686c4507352",
+   "title": "Sales Trainee - Limpopo",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "Polokwane Brewery, South Africa",
+   "province": "Limpopo",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Polokwane-Brewery/DynamX-Sales-Trainee-Programme---Limpopo_30104773",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "3afe14c10304bc2d",
+   "title": "Sales Trainee - Gauteng",
+   "company": "The South African Breweries (AB InBev)",
+   "sector": "Manufacturing & FMCG",
+   "location": "Alrode Brewery, South Africa",
+   "province": "",
+   "job_type": "Trainee",
+   "faculties": [
+    "Commerce"
+   ],
+   "closing_date": "2027-01-10",
+   "posted_date": "2026-12-23",
+   "url": "https://wd1.myworkdaysite.com/recruiting/abinbev/SAB/job/Alrode-Brewery/DynamX-Sales-Trainee-Programme---Gauteng_30104767-1",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  },
+  {
+   "id": "2541fbe77e6603fc",
+   "title": "GRADUATES",
+   "company": "WBHO",
+   "sector": "Engineering & Built Environment",
+   "location": "",
+   "province": "",
+   "job_type": "Graduate programme",
+   "faculties": [
+    "Built Environment",
+    "Engineering",
+    "Science"
+   ],
+   "closing_date": null,
+   "posted_date": null,
+   "url": "https://www.wbho.co.za/careers-and-students/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "confidence": "high"
+  }
+ ]
 }
