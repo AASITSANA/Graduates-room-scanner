@@ -1,42 +1,5 @@
 {
- "date": "2026-12-25",
- "count": 2,
- "jobs": [
-  {
-   "id": "f0b0e6f46283c95a",
-   "title": "YOUTH DEVELOPMENT PROGRAMME",
-   "company": "Public Investment Corporation (PIC)",
-   "sector": "Banking & Finance",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "All faculties"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.pic.gov.za/youthdevprog",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "confidence": "high"
-  },
-  {
-   "id": "d8793baa8ac1d7ed",
-   "title": "GRADUATE DEVELOPMENT",
-   "company": "Public Investment Corporation (PIC)",
-   "sector": "Banking & Finance",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "All faculties"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.pic.gov.za/graduate",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "confidence": "high"
-  }
- ]
+ "date": "2026-12-26",
+ "count": 0,
+ "jobs": []
 }
