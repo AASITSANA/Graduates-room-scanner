@@ -1,30 +1,12 @@
 {
- "date": "2026-12-30",
- "count": 10,
+ "date": "2026-12-31",
+ "count": 2,
  "jobs": [
   {
-   "id": "4140016c469cf3cf",
-   "title": "Youth Development Programme",
-   "company": "Armscor",
-   "sector": "Development Finance & Research",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "IT"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://armscor.co.za/internship/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "high"
-  },
-  {
-   "id": "7673787255d3eecc",
-   "title": "View internships",
-   "company": "Armscor",
-   "sector": "Development Finance & Research",
+   "id": "7c959a1d237db2bd",
+   "title": "merSETA Intern Application Form",
+   "company": "merSETA",
+   "sector": "SETA",
    "location": "",
    "province": "",
    "job_type": "Internship",
@@ -33,158 +15,27 @@
    ],
    "closing_date": null,
    "posted_date": null,
-   "url": "https://armscor.co.za/wp-content/uploads/2026/01/TDP-Advert-2026.pdf",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "url": "https://www.merseta.org.za/wp-content/uploads/2022/07/merSETA-Intern-Application-Form_.pdf",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "confidence": "high"
   },
   {
-   "id": "5af2de27060cbeba",
-   "title": "Law Graduates",
-   "company": "Bowmans",
-   "sector": "Law",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "IT",
-    "Law"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://bowmanslaw.com/graduate-recruitment/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "high"
-  },
-  {
-   "id": "afc99a4db07c64e4",
-   "title": "Branch Advisor FAIS",
-   "company": "FNB (FirstRand)",
-   "sector": "Banking & Finance",
-   "location": "South Africa",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": "2027-01-04",
-   "posted_date": "2026-12-28",
-   "url": "https://firstrand.wd3.myworkdayjobs.com/FRB/job/East-London/Branch-Advisor-FAIS_R56207",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "check"
-  },
-  {
-   "id": "6ecf653ca8b89828",
-   "title": "FNB Community Advisor",
-   "company": "FNB (FirstRand)",
-   "sector": "Banking & Finance",
-   "location": "South Africa",
-   "province": "",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": "2027-01-04",
-   "posted_date": "2026-12-28",
-   "url": "https://firstrand.wd3.myworkdayjobs.com/FRB/job/Sterkspruit/FNB-Community-Advisor_R56206",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "check"
-  },
-  {
-   "id": "d1ab6676614d7c0c",
-   "title": "Internships",
-   "company": "MICT SETA",
+   "id": "f40fd8eb47b98471",
+   "title": "Return on Investment tool Check how apprenticeships generate profit.",
+   "company": "merSETA",
    "sector": "SETA",
    "location": "",
    "province": "",
-   "job_type": "Internship",
-   "faculties": [
-    "IT"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://mict.org.za/internships/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "high"
-  },
-  {
-   "id": "177fffcade287aba",
-   "title": "Work Integrated Learning (WIL)",
-   "company": "MICT SETA",
-   "sector": "SETA",
-   "location": "",
-   "province": "",
-   "job_type": "Entry-level",
+   "job_type": "Trainee",
    "faculties": [
     "Commerce"
    ],
    "closing_date": null,
    "posted_date": null,
-   "url": "https://mict.org.za/work-integrated-learning-wil/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "high"
-  },
-  {
-   "id": "fea30de1a8a88213",
-   "title": "Internships",
-   "company": "Sibanye-Stillwater",
-   "sector": "Mining & Resources",
-   "location": "",
-   "province": "",
-   "job_type": "Internship",
-   "faculties": [
-    "Health",
-    "Commerce",
-    "Engineering"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.sibanyestillwater.com/careers/south-africa/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "high"
-  },
-  {
-   "id": "6ce51f1915ccd85e",
-   "title": "Puller Bread Baskets",
-   "company": "Tiger Brands",
-   "sector": "Manufacturing & FMCG",
-   "location": "Germiston, South Africa",
-   "province": "Gauteng",
-   "job_type": "Entry-level",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": "2026-12-10",
-   "url": "https://tigerbrands.wd103.myworkdayjobs.com/TigerBrands/job/Germiston/Puller-Bread-Baskets_JR004139-1",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "confidence": "check"
-  },
-  {
-   "id": "2541fbe77e6603fc",
-   "title": "GRADUATES",
-   "company": "WBHO",
-   "sector": "Engineering & Built Environment",
-   "location": "",
-   "province": "",
-   "job_type": "Graduate programme",
-   "faculties": [
-    "Built Environment",
-    "Engineering",
-    "Science"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.wbho.co.za/careers-and-students/",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "url": "http://roi.merseta.org.za/",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "confidence": "high"
   }
  ]
