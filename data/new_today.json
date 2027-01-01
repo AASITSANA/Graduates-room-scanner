@@ -1,42 +1,5 @@
 {
- "date": "2026-12-31",
- "count": 2,
- "jobs": [
-  {
-   "id": "7c959a1d237db2bd",
-   "title": "merSETA Intern Application Form",
-   "company": "merSETA",
-   "sector": "SETA",
-   "location": "",
-   "province": "",
-   "job_type": "Internship",
-   "faculties": [
-    "All faculties"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "https://www.merseta.org.za/wp-content/uploads/2022/07/merSETA-Intern-Application-Form_.pdf",
-   "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "confidence": "high"
-  },
-  {
-   "id": "f40fd8eb47b98471",
-   "title": "Return on Investment tool Check how apprenticeships generate profit.",
-   "company": "merSETA",
-   "sector": "SETA",
-   "location": "",
-   "province": "",
-   "job_type": "Trainee",
-   "faculties": [
-    "Commerce"
-   ],
-   "closing_date": null,
-   "posted_date": null,
-   "url": "http://roi.merseta.org.za/",
-   "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "confidence": "high"
-  }
- ]
+ "date": "2027-01-01",
+ "count": 0,
+ "jobs": []
 }
